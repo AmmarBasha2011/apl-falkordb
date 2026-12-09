@@ -1,20 +1,20 @@
 {
-  "name": "falkordb",
-  "package": "FalkorDB",
-  "version": "1.0.0",
-  "title": "مكتبة falkordb — مكتبة falkordb للغة APL للغة APL",
-  "description": "مكتبة falkordb للغة APL. كلمات عربية للغة APL تلف حزمة falkordb.",
-  "entry": "falkordb_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "FalkorDB"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "falkordb"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-falkordb"
+ "name": "falkordb",
+ "package": "FalkorDB",
+ "version": "1.0.0",
+ "title": "مكتبة falkordb للغة APL",
+ "description": "مكتبة falkordb للغة APL. كلمات عربية للغة APL تلف حزمة falkordb.",
+ "entry": "falkordb_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "FalkorDB"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "falkordb"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-falkordb"
 }
