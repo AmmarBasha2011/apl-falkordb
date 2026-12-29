@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة falkordb للغة APL
 
 مكتبة falkordb للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `falkordb`.
